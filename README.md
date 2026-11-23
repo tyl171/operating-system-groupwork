@@ -382,3 +382,15 @@ command line (`-y -d 3 -f 10000`, three runs per setting) and the same steps.
 The per-run measurements are in
 [`results/extension/cores.csv`](results/extension/cores.csv), and the analysis is
 written up in [`claim2extension.md`](claim2extension.md).
+
+
+## Reproduction basis
+
+- Upstream artifact: <https://github.com/wcventure/PERIOD>, used unmodified through the
+  pinned image `wcventure/period:stable`
+  (digest `sha256:8f47d8b9148f2db579627842026e722d0f205ddeab13e70ee41a8df3dbd59fbc`).
+  Nothing under `tool/` or `evaluation/` inside the image was modified.
+- Starting commit of this repository: `3eb47f1` (Initial commit, 2026-10-23).
+- Files added by us (everything else is upstream): `scripts/`, `results/`, `logs/`,
+  `docs/`, `INSTALL.md`, `TEST.md`, `claim2cve.md`, `sctinspect.md`,
+  `claim2extension.md`, and the results sections of `README.md`.
