@@ -1,0 +1,399 @@
++ cd /home/operating/sctbench
++ source env.sh
+++ export ROOT=/home/operating/sctbench
+++ ROOT=/home/operating/sctbench
+++ export cluster=0
+++ cluster=0
+++ export PROTOBUF_HOME=/usr
+++ PROTOBUF_HOME=/usr
+++ export MAPLE_HOME=/home/operating/sctbench/maple
+++ MAPLE_HOME=/home/operating/sctbench/maple
+++ export PIN_HOME=/home/operating/sctbench/pin
+++ PIN_HOME=/home/operating/sctbench/pin
+++ export PATH=/home/operating/sctbench/maple/script:/home/operating/sctbench/scripts:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ PATH=/home/operating/sctbench/maple/script:/home/operating/sctbench/scripts:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++ cat
++ echo 'waiting for sct_base2.sh to finish ...'
+waiting for sct_base2.sh to finish ...
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
++ sleep 60
++ pgrep -f '[s]ct_base2.sh'
+++ date
++ echo 'qsort suite finished at 2026年 12月 01日 星期二 01:59:24 CST'
+qsort suite finished at 2026年 12月 01日 星期二 01:59:24 CST
++ pkill -f '[r]un_many.py'
++ pkill -f '[r]un_single.py'
++ sleep 2
++ echo '================ deadlock race phase ================'
+================ deadlock race phase ================
++ run_many.py -mode race -max 2 benchmarks/dl_only.txt
+['./run.sh', 'deadlock01_bad']
+['./run.sh', 'deadlock01_bad']
+['/home/operating/sctbench/scripts/run_single.sh', 'concurrent-software-benchmarks', 'deadlock01_bad', '/home/operating/sctbench/benchmarks/__results/2026-12-01-01-59-26', '30', '2', '3', '11', '0', '2', '10000', '0', '0', 'race']
++ echo race_dl_rc=0
+race_dl_rc=0
++ date
+2026年 12月 01日 星期二 01:59:27 CST
++ for rep in 1 2 3
++ for m in pb db dfs
++ echo '================ dl rep=1 mode=pb ================'
+================ dl rep=1 mode=pb ================
++ date
+2026年 12月 01日 星期二 01:59:27 CST
++ run_many.py -mode pb -limit 10000 -tl 3600 benchmarks/dl_only.txt
+['./run.sh', 'deadlock01_bad']
+['./run.sh', 'deadlock01_bad']
+['./run.sh', 'deadlock01_bad']
+['./run.sh', 'deadlock01_bad']
+['./run.sh', 'deadlock01_bad']
+['/home/operating/sctbench/scripts/run_single.sh', 'concurrent-software-benchmarks', 'deadlock01_bad', '/home/operating/sctbench/benchmarks/__results/2026-12-01-01-59-27', '3600', '2', '3', '11', '0', '5', '10000', '0', '0', 'pb']
++ echo dl_pb_rep1_rc=0
+dl_pb_rep1_rc=0
++ head -n 1
++ ls -dt benchmarks/__results/2026-11-30-19-06-42/ benchmarks/__results/2026-11-30-19-06-43/ benchmarks/__results/2026-11-30-19-07-40/ benchmarks/__results/2026-11-30-19-08-22/ benchmarks/__results/2026-11-30-19-11-48/ benchmarks/__results/2026-11-30-19-13-35/ benchmarks/__results/2026-11-30-19-13-59/ benchmarks/__results/2026-11-30-19-14-01/ benchmarks/__results/2026-11-30-19-26-06/ benchmarks/__results/2026-11-30-19-32-43/ benchmarks/__results/2026-11-30-19-36-00/ benchmarks/__results/2026-11-30-19-45-31/ benchmarks/__results/2026-11-30-19-45-32/ benchmarks/__results/2026-11-30-19-45-53/ benchmarks/__results/2026-11-30-19-46-12/ benchmarks/__results/2026-11-30-19-46-20/ benchmarks/__results/2026-11-30-19-46-41/ benchmarks/__results/2026-11-30-19-46-59/ benchmarks/__results/2026-11-30-19-47-07/ benchmarks/__results/2026-11-30-19-47-28/ benchmarks/__results/2026-11-30-19-47-48/ benchmarks/__results/2026-11-30-20-13-30/ benchmarks/__results/2026-11-30-20-55-40/ benchmarks/__results/2026-11-30-21-26-02/ benchmarks/__results/2026-11-30-22-30-12/ benchmarks/__results/2026-11-30-23-12-25/ benchmarks/__results/2026-11-30-23-42-48/ benchmarks/__results/2026-12-01-00-47-19/ benchmarks/__results/2026-12-01-01-29-10/ benchmarks/__results/2026-12-01-01-59-26/ benchmarks/__results/2026-12-01-01-59-27/
+benchmarks/__results/2026-12-01-01-59-27/
++ date
+2026年 12月 01日 星期二 01:59:47 CST
++ for m in pb db dfs
++ echo '================ dl rep=1 mode=db ================'
+================ dl rep=1 mode=db ================
++ date
+2026年 12月 01日 星期二 01:59:47 CST
++ run_many.py -mode db -limit 10000 -tl 3600 benchmarks/dl_only.txt
+['./run.sh', 'deadlock01_bad']
+['./run.sh', 'deadlock01_bad']
+['./run.sh', 'deadlock01_bad']
+['./run.sh', 'deadlock01_bad']
+['./run.sh', 'deadlock01_bad']
+['/home/operating/sctbench/scripts/run_single.sh', 'concurrent-software-benchmarks', 'deadlock01_bad', '/home/operating/sctbench/benchmarks/__results/2026-12-01-01-59-47', '3600', '2', '3', '11', '0', '5', '10000', '0', '0', 'db']
++ echo dl_db_rep1_rc=0
+dl_db_rep1_rc=0
++ ls -dt benchmarks/__results/2026-11-30-19-06-42/ benchmarks/__results/2026-11-30-19-06-43/ benchmarks/__results/2026-11-30-19-07-40/ benchmarks/__results/2026-11-30-19-08-22/ benchmarks/__results/2026-11-30-19-11-48/ benchmarks/__results/2026-11-30-19-13-35/ benchmarks/__results/2026-11-30-19-13-59/ benchmarks/__results/2026-11-30-19-14-01/ benchmarks/__results/2026-11-30-19-26-06/ benchmarks/__results/2026-11-30-19-32-43/ benchmarks/__results/2026-11-30-19-36-00/ benchmarks/__results/2026-11-30-19-45-31/ benchmarks/__results/2026-11-30-19-45-32/ benchmarks/__results/2026-11-30-19-45-53/ benchmarks/__results/2026-11-30-19-46-12/ benchmarks/__results/2026-11-30-19-46-20/ benchmarks/__results/2026-11-30-19-46-41/ benchmarks/__results/2026-11-30-19-46-59/ benchmarks/__results/2026-11-30-19-47-07/ benchmarks/__results/2026-11-30-19-47-28/ benchmarks/__results/2026-11-30-19-47-48/ benchmarks/__results/2026-11-30-20-13-30/ benchmarks/__results/2026-11-30-20-55-40/ benchmarks/__results/2026-11-30-21-26-02/ benchmarks/__results/2026-11-30-22-30-12/ benchmarks/__results/2026-11-30-23-12-25/ benchmarks/__results/2026-11-30-23-42-48/ benchmarks/__results/2026-12-01-00-47-19/ benchmarks/__results/2026-12-01-01-29-10/ benchmarks/__results/2026-12-01-01-59-26/ benchmarks/__results/2026-12-01-01-59-27/ benchmarks/__results/2026-12-01-01-59-47/
++ head -n 1
+benchmarks/__results/2026-12-01-01-59-47/
++ date
+2026年 12月 01日 星期二 02:00:05 CST
++ for m in pb db dfs
++ echo '================ dl rep=1 mode=dfs ================'
+================ dl rep=1 mode=dfs ================
++ date
+2026年 12月 01日 星期二 02:00:05 CST
++ run_many.py -mode dfs -limit 10000 -tl 3600 benchmarks/dl_only.txt
+['./run.sh', 'deadlock01_bad']
+['/home/operating/sctbench/scripts/run_single.sh', 'concurrent-software-benchmarks', 'deadlock01_bad', '/home/operating/sctbench/benchmarks/__results/2026-12-01-02-00-05', '3600', '2', '3', '11', '0', '0', '10000', '0', '0', 'dfs']
++ echo dl_dfs_rep1_rc=0
+dl_dfs_rep1_rc=0
++ ls -dt benchmarks/__results/2026-11-30-19-06-42/ benchmarks/__results/2026-11-30-19-06-43/ benchmarks/__results/2026-11-30-19-07-40/ benchmarks/__results/2026-11-30-19-08-22/ benchmarks/__results/2026-11-30-19-11-48/ benchmarks/__results/2026-11-30-19-13-35/ benchmarks/__results/2026-11-30-19-13-59/ benchmarks/__results/2026-11-30-19-14-01/ benchmarks/__results/2026-11-30-19-26-06/ benchmarks/__results/2026-11-30-19-32-43/ benchmarks/__results/2026-11-30-19-36-00/ benchmarks/__results/2026-11-30-19-45-31/ benchmarks/__results/2026-11-30-19-45-32/ benchmarks/__results/2026-11-30-19-45-53/ benchmarks/__results/2026-11-30-19-46-12/ benchmarks/__results/2026-11-30-19-46-20/ benchmarks/__results/2026-11-30-19-46-41/ benchmarks/__results/2026-11-30-19-46-59/ benchmarks/__results/2026-11-30-19-47-07/ benchmarks/__results/2026-11-30-19-47-28/ benchmarks/__results/2026-11-30-19-47-48/ benchmarks/__results/2026-11-30-20-13-30/ benchmarks/__results/2026-11-30-20-55-40/ benchmarks/__results/2026-11-30-21-26-02/ benchmarks/__results/2026-11-30-22-30-12/ benchmarks/__results/2026-11-30-23-12-25/ benchmarks/__results/2026-11-30-23-42-48/ benchmarks/__results/2026-12-01-00-47-19/ benchmarks/__results/2026-12-01-01-29-10/ benchmarks/__results/2026-12-01-01-59-26/ benchmarks/__results/2026-12-01-01-59-27/ benchmarks/__results/2026-12-01-01-59-47/ benchmarks/__results/2026-12-01-02-00-05/
++ head -n 1
+benchmarks/__results/2026-12-01-02-00-05/
++ date
+2026年 12月 01日 星期二 02:00:12 CST
++ for rep in 1 2 3
++ for m in pb db dfs
++ echo '================ dl rep=2 mode=pb ================'
+================ dl rep=2 mode=pb ================
++ date
+2026年 12月 01日 星期二 02:00:12 CST
++ run_many.py -mode pb -limit 10000 -tl 3600 benchmarks/dl_only.txt
+['./run.sh', 'deadlock01_bad']
+['./run.sh', 'deadlock01_bad']
+['./run.sh', 'deadlock01_bad']
+['./run.sh', 'deadlock01_bad']
+['./run.sh', 'deadlock01_bad']
+['/home/operating/sctbench/scripts/run_single.sh', 'concurrent-software-benchmarks', 'deadlock01_bad', '/home/operating/sctbench/benchmarks/__results/2026-12-01-02-00-12', '3600', '2', '3', '11', '0', '5', '10000', '0', '0', 'pb']
++ echo dl_pb_rep2_rc=0
+dl_pb_rep2_rc=0
++ ls -dt benchmarks/__results/2026-11-30-19-06-42/ benchmarks/__results/2026-11-30-19-06-43/ benchmarks/__results/2026-11-30-19-07-40/ benchmarks/__results/2026-11-30-19-08-22/ benchmarks/__results/2026-11-30-19-11-48/ benchmarks/__results/2026-11-30-19-13-35/ benchmarks/__results/2026-11-30-19-13-59/ benchmarks/__results/2026-11-30-19-14-01/ benchmarks/__results/2026-11-30-19-26-06/ benchmarks/__results/2026-11-30-19-32-43/ benchmarks/__results/2026-11-30-19-36-00/ benchmarks/__results/2026-11-30-19-45-31/ benchmarks/__results/2026-11-30-19-45-32/ benchmarks/__results/2026-11-30-19-45-53/ benchmarks/__results/2026-11-30-19-46-12/ benchmarks/__results/2026-11-30-19-46-20/ benchmarks/__results/2026-11-30-19-46-41/ benchmarks/__results/2026-11-30-19-46-59/ benchmarks/__results/2026-11-30-19-47-07/ benchmarks/__results/2026-11-30-19-47-28/ benchmarks/__results/2026-11-30-19-47-48/ benchmarks/__results/2026-11-30-20-13-30/ benchmarks/__results/2026-11-30-20-55-40/ benchmarks/__results/2026-11-30-21-26-02/ benchmarks/__results/2026-11-30-22-30-12/ benchmarks/__results/2026-11-30-23-12-25/ benchmarks/__results/2026-11-30-23-42-48/ benchmarks/__results/2026-12-01-00-47-19/ benchmarks/__results/2026-12-01-01-29-10/ benchmarks/__results/2026-12-01-01-59-26/ benchmarks/__results/2026-12-01-01-59-27/ benchmarks/__results/2026-12-01-01-59-47/ benchmarks/__results/2026-12-01-02-00-05/ benchmarks/__results/2026-12-01-02-00-12/
++ head -n 1
+benchmarks/__results/2026-12-01-02-00-12/
++ date
+2026年 12月 01日 星期二 02:00:32 CST
++ for m in pb db dfs
++ echo '================ dl rep=2 mode=db ================'
+================ dl rep=2 mode=db ================
++ date
+2026年 12月 01日 星期二 02:00:32 CST
++ run_many.py -mode db -limit 10000 -tl 3600 benchmarks/dl_only.txt
+['./run.sh', 'deadlock01_bad']
+['./run.sh', 'deadlock01_bad']
+['./run.sh', 'deadlock01_bad']
+['./run.sh', 'deadlock01_bad']
+['./run.sh', 'deadlock01_bad']
+['/home/operating/sctbench/scripts/run_single.sh', 'concurrent-software-benchmarks', 'deadlock01_bad', '/home/operating/sctbench/benchmarks/__results/2026-12-01-02-00-32', '3600', '2', '3', '11', '0', '5', '10000', '0', '0', 'db']
++ echo dl_db_rep2_rc=0
+dl_db_rep2_rc=0
++ ls -dt benchmarks/__results/2026-11-30-19-06-42/ benchmarks/__results/2026-11-30-19-06-43/ benchmarks/__results/2026-11-30-19-07-40/ benchmarks/__results/2026-11-30-19-08-22/ benchmarks/__results/2026-11-30-19-11-48/ benchmarks/__results/2026-11-30-19-13-35/ benchmarks/__results/2026-11-30-19-13-59/ benchmarks/__results/2026-11-30-19-14-01/ benchmarks/__results/2026-11-30-19-26-06/ benchmarks/__results/2026-11-30-19-32-43/ benchmarks/__results/2026-11-30-19-36-00/ benchmarks/__results/2026-11-30-19-45-31/ benchmarks/__results/2026-11-30-19-45-32/ benchmarks/__results/2026-11-30-19-45-53/ benchmarks/__results/2026-11-30-19-46-12/ benchmarks/__results/2026-11-30-19-46-20/ benchmarks/__results/2026-11-30-19-46-41/ benchmarks/__results/2026-11-30-19-46-59/ benchmarks/__results/2026-11-30-19-47-07/ benchmarks/__results/2026-11-30-19-47-28/ benchmarks/__results/2026-11-30-19-47-48/ benchmarks/__results/2026-11-30-20-13-30/ benchmarks/__results/2026-11-30-20-55-40/ benchmarks/__results/2026-11-30-21-26-02/ benchmarks/__results/2026-11-30-22-30-12/ benchmarks/__results/2026-11-30-23-12-25/ benchmarks/__results/2026-11-30-23-42-48/ benchmarks/__results/2026-12-01-00-47-19/ benchmarks/__results/2026-12-01-01-29-10/ benchmarks/__results/2026-12-01-01-59-26/ benchmarks/__results/2026-12-01-01-59-27/ benchmarks/__results/2026-12-01-01-59-47/ benchmarks/__results/2026-12-01-02-00-05/ benchmarks/__results/2026-12-01-02-00-12/ benchmarks/__results/2026-12-01-02-00-32/
++ head -n 1
+benchmarks/__results/2026-12-01-02-00-32/
++ date
+2026年 12月 01日 星期二 02:00:50 CST
++ for m in pb db dfs
++ echo '================ dl rep=2 mode=dfs ================'
+================ dl rep=2 mode=dfs ================
++ date
+2026年 12月 01日 星期二 02:00:50 CST
++ run_many.py -mode dfs -limit 10000 -tl 3600 benchmarks/dl_only.txt
+['./run.sh', 'deadlock01_bad']
+['/home/operating/sctbench/scripts/run_single.sh', 'concurrent-software-benchmarks', 'deadlock01_bad', '/home/operating/sctbench/benchmarks/__results/2026-12-01-02-00-50', '3600', '2', '3', '11', '0', '0', '10000', '0', '0', 'dfs']
++ echo dl_dfs_rep2_rc=0
+dl_dfs_rep2_rc=0
++ head -n 1
++ ls -dt benchmarks/__results/2026-11-30-19-06-42/ benchmarks/__results/2026-11-30-19-06-43/ benchmarks/__results/2026-11-30-19-07-40/ benchmarks/__results/2026-11-30-19-08-22/ benchmarks/__results/2026-11-30-19-11-48/ benchmarks/__results/2026-11-30-19-13-35/ benchmarks/__results/2026-11-30-19-13-59/ benchmarks/__results/2026-11-30-19-14-01/ benchmarks/__results/2026-11-30-19-26-06/ benchmarks/__results/2026-11-30-19-32-43/ benchmarks/__results/2026-11-30-19-36-00/ benchmarks/__results/2026-11-30-19-45-31/ benchmarks/__results/2026-11-30-19-45-32/ benchmarks/__results/2026-11-30-19-45-53/ benchmarks/__results/2026-11-30-19-46-12/ benchmarks/__results/2026-11-30-19-46-20/ benchmarks/__results/2026-11-30-19-46-41/ benchmarks/__results/2026-11-30-19-46-59/ benchmarks/__results/2026-11-30-19-47-07/ benchmarks/__results/2026-11-30-19-47-28/ benchmarks/__results/2026-11-30-19-47-48/ benchmarks/__results/2026-11-30-20-13-30/ benchmarks/__results/2026-11-30-20-55-40/ benchmarks/__results/2026-11-30-21-26-02/ benchmarks/__results/2026-11-30-22-30-12/ benchmarks/__results/2026-11-30-23-12-25/ benchmarks/__results/2026-11-30-23-42-48/ benchmarks/__results/2026-12-01-00-47-19/ benchmarks/__results/2026-12-01-01-29-10/ benchmarks/__results/2026-12-01-01-59-26/ benchmarks/__results/2026-12-01-01-59-27/ benchmarks/__results/2026-12-01-01-59-47/ benchmarks/__results/2026-12-01-02-00-05/ benchmarks/__results/2026-12-01-02-00-12/ benchmarks/__results/2026-12-01-02-00-32/ benchmarks/__results/2026-12-01-02-00-50/
+benchmarks/__results/2026-12-01-02-00-50/
++ date
+2026年 12月 01日 星期二 02:00:57 CST
++ for rep in 1 2 3
++ for m in pb db dfs
++ echo '================ dl rep=3 mode=pb ================'
+================ dl rep=3 mode=pb ================
++ date
+2026年 12月 01日 星期二 02:00:57 CST
++ run_many.py -mode pb -limit 10000 -tl 3600 benchmarks/dl_only.txt
+['./run.sh', 'deadlock01_bad']
+['./run.sh', 'deadlock01_bad']
+['./run.sh', 'deadlock01_bad']
+['./run.sh', 'deadlock01_bad']
+['./run.sh', 'deadlock01_bad']
+['/home/operating/sctbench/scripts/run_single.sh', 'concurrent-software-benchmarks', 'deadlock01_bad', '/home/operating/sctbench/benchmarks/__results/2026-12-01-02-00-57', '3600', '2', '3', '11', '0', '5', '10000', '0', '0', 'pb']
++ echo dl_pb_rep3_rc=0
+dl_pb_rep3_rc=0
++ head -n 1
++ ls -dt benchmarks/__results/2026-11-30-19-06-42/ benchmarks/__results/2026-11-30-19-06-43/ benchmarks/__results/2026-11-30-19-07-40/ benchmarks/__results/2026-11-30-19-08-22/ benchmarks/__results/2026-11-30-19-11-48/ benchmarks/__results/2026-11-30-19-13-35/ benchmarks/__results/2026-11-30-19-13-59/ benchmarks/__results/2026-11-30-19-14-01/ benchmarks/__results/2026-11-30-19-26-06/ benchmarks/__results/2026-11-30-19-32-43/ benchmarks/__results/2026-11-30-19-36-00/ benchmarks/__results/2026-11-30-19-45-31/ benchmarks/__results/2026-11-30-19-45-32/ benchmarks/__results/2026-11-30-19-45-53/ benchmarks/__results/2026-11-30-19-46-12/ benchmarks/__results/2026-11-30-19-46-20/ benchmarks/__results/2026-11-30-19-46-41/ benchmarks/__results/2026-11-30-19-46-59/ benchmarks/__results/2026-11-30-19-47-07/ benchmarks/__results/2026-11-30-19-47-28/ benchmarks/__results/2026-11-30-19-47-48/ benchmarks/__results/2026-11-30-20-13-30/ benchmarks/__results/2026-11-30-20-55-40/ benchmarks/__results/2026-11-30-21-26-02/ benchmarks/__results/2026-11-30-22-30-12/ benchmarks/__results/2026-11-30-23-12-25/ benchmarks/__results/2026-11-30-23-42-48/ benchmarks/__results/2026-12-01-00-47-19/ benchmarks/__results/2026-12-01-01-29-10/ benchmarks/__results/2026-12-01-01-59-26/ benchmarks/__results/2026-12-01-01-59-27/ benchmarks/__results/2026-12-01-01-59-47/ benchmarks/__results/2026-12-01-02-00-05/ benchmarks/__results/2026-12-01-02-00-12/ benchmarks/__results/2026-12-01-02-00-32/ benchmarks/__results/2026-12-01-02-00-50/ benchmarks/__results/2026-12-01-02-00-57/
+benchmarks/__results/2026-12-01-02-00-57/
++ date
+2026年 12月 01日 星期二 02:01:17 CST
++ for m in pb db dfs
++ echo '================ dl rep=3 mode=db ================'
+================ dl rep=3 mode=db ================
++ date
+2026年 12月 01日 星期二 02:01:17 CST
++ run_many.py -mode db -limit 10000 -tl 3600 benchmarks/dl_only.txt
+['./run.sh', 'deadlock01_bad']
+['./run.sh', 'deadlock01_bad']
+['./run.sh', 'deadlock01_bad']
+['./run.sh', 'deadlock01_bad']
+['./run.sh', 'deadlock01_bad']
+['/home/operating/sctbench/scripts/run_single.sh', 'concurrent-software-benchmarks', 'deadlock01_bad', '/home/operating/sctbench/benchmarks/__results/2026-12-01-02-01-17', '3600', '2', '3', '11', '0', '5', '10000', '0', '0', 'db']
++ echo dl_db_rep3_rc=0
+dl_db_rep3_rc=0
++ ls -dt benchmarks/__results/2026-11-30-19-06-42/ benchmarks/__results/2026-11-30-19-06-43/ benchmarks/__results/2026-11-30-19-07-40/ benchmarks/__results/2026-11-30-19-08-22/ benchmarks/__results/2026-11-30-19-11-48/ benchmarks/__results/2026-11-30-19-13-35/ benchmarks/__results/2026-11-30-19-13-59/ benchmarks/__results/2026-11-30-19-14-01/ benchmarks/__results/2026-11-30-19-26-06/ benchmarks/__results/2026-11-30-19-32-43/ benchmarks/__results/2026-11-30-19-36-00/ benchmarks/__results/2026-11-30-19-45-31/ benchmarks/__results/2026-11-30-19-45-32/ benchmarks/__results/2026-11-30-19-45-53/ benchmarks/__results/2026-11-30-19-46-12/ benchmarks/__results/2026-11-30-19-46-20/ benchmarks/__results/2026-11-30-19-46-41/ benchmarks/__results/2026-11-30-19-46-59/ benchmarks/__results/2026-11-30-19-47-07/ benchmarks/__results/2026-11-30-19-47-28/ benchmarks/__results/2026-11-30-19-47-48/ benchmarks/__results/2026-11-30-20-13-30/ benchmarks/__results/2026-11-30-20-55-40/ benchmarks/__results/2026-11-30-21-26-02/ benchmarks/__results/2026-11-30-22-30-12/ benchmarks/__results/2026-11-30-23-12-25/ benchmarks/__results/2026-11-30-23-42-48/ benchmarks/__results/2026-12-01-00-47-19/ benchmarks/__results/2026-12-01-01-29-10/ benchmarks/__results/2026-12-01-01-59-26/ benchmarks/__results/2026-12-01-01-59-27/ benchmarks/__results/2026-12-01-01-59-47/ benchmarks/__results/2026-12-01-02-00-05/ benchmarks/__results/2026-12-01-02-00-12/ benchmarks/__results/2026-12-01-02-00-32/ benchmarks/__results/2026-12-01-02-00-50/ benchmarks/__results/2026-12-01-02-00-57/ benchmarks/__results/2026-12-01-02-01-17/
++ head -n 1
+benchmarks/__results/2026-12-01-02-01-17/
++ date
+2026年 12月 01日 星期二 02:01:34 CST
++ for m in pb db dfs
++ echo '================ dl rep=3 mode=dfs ================'
+================ dl rep=3 mode=dfs ================
++ date
+2026年 12月 01日 星期二 02:01:34 CST
++ run_many.py -mode dfs -limit 10000 -tl 3600 benchmarks/dl_only.txt
+['./run.sh', 'deadlock01_bad']
+['/home/operating/sctbench/scripts/run_single.sh', 'concurrent-software-benchmarks', 'deadlock01_bad', '/home/operating/sctbench/benchmarks/__results/2026-12-01-02-01-34', '3600', '2', '3', '11', '0', '0', '10000', '0', '0', 'dfs']
++ echo dl_dfs_rep3_rc=0
+dl_dfs_rep3_rc=0
++ ls -dt benchmarks/__results/2026-11-30-19-06-42/ benchmarks/__results/2026-11-30-19-06-43/ benchmarks/__results/2026-11-30-19-07-40/ benchmarks/__results/2026-11-30-19-08-22/ benchmarks/__results/2026-11-30-19-11-48/ benchmarks/__results/2026-11-30-19-13-35/ benchmarks/__results/2026-11-30-19-13-59/ benchmarks/__results/2026-11-30-19-14-01/ benchmarks/__results/2026-11-30-19-26-06/ benchmarks/__results/2026-11-30-19-32-43/ benchmarks/__results/2026-11-30-19-36-00/ benchmarks/__results/2026-11-30-19-45-31/ benchmarks/__results/2026-11-30-19-45-32/ benchmarks/__results/2026-11-30-19-45-53/ benchmarks/__results/2026-11-30-19-46-12/ benchmarks/__results/2026-11-30-19-46-20/ benchmarks/__results/2026-11-30-19-46-41/ benchmarks/__results/2026-11-30-19-46-59/ benchmarks/__results/2026-11-30-19-47-07/ benchmarks/__results/2026-11-30-19-47-28/ benchmarks/__results/2026-11-30-19-47-48/ benchmarks/__results/2026-11-30-20-13-30/ benchmarks/__results/2026-11-30-20-55-40/ benchmarks/__results/2026-11-30-21-26-02/ benchmarks/__results/2026-11-30-22-30-12/ benchmarks/__results/2026-11-30-23-12-25/ benchmarks/__results/2026-11-30-23-42-48/ benchmarks/__results/2026-12-01-00-47-19/ benchmarks/__results/2026-12-01-01-29-10/ benchmarks/__results/2026-12-01-01-59-26/ benchmarks/__results/2026-12-01-01-59-27/ benchmarks/__results/2026-12-01-01-59-47/ benchmarks/__results/2026-12-01-02-00-05/ benchmarks/__results/2026-12-01-02-00-12/ benchmarks/__results/2026-12-01-02-00-32/ benchmarks/__results/2026-12-01-02-00-50/ benchmarks/__results/2026-12-01-02-00-57/ benchmarks/__results/2026-12-01-02-01-17/ benchmarks/__results/2026-12-01-02-01-34/
++ head -n 1
+benchmarks/__results/2026-12-01-02-01-34/
++ date
+2026年 12月 01日 星期二 02:01:42 CST
++ echo DL2_DONE
+DL2_DONE
+++ date
++ echo 'finished at 2026年 12月 01日 星期二 02:01:42 CST'
+finished at 2026年 12月 01日 星期二 02:01:42 CST

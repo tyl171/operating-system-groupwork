@@ -1,0 +1,161 @@
++ cd /home/operating/sctbench
++ source env.sh
+++ export ROOT=/home/operating/sctbench
+++ ROOT=/home/operating/sctbench
+++ export cluster=0
+++ cluster=0
+++ export PROTOBUF_HOME=/usr
+++ PROTOBUF_HOME=/usr
+++ export MAPLE_HOME=/home/operating/sctbench/maple
+++ MAPLE_HOME=/home/operating/sctbench/maple
+++ export PIN_HOME=/home/operating/sctbench/pin
+++ PIN_HOME=/home/operating/sctbench/pin
+++ export PATH=/home/operating/sctbench/maple/script:/home/operating/sctbench/scripts:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ PATH=/home/operating/sctbench/maple/script:/home/operating/sctbench/scripts:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++ pkill -f run_many.py
++ pkill -f run_single.py
++ pkill -f pin.sh
++ sleep 2
++ cat
++ for rep in 1 2 3
++ for m in pb db dfs
++ echo '================ rep=1 mode=pb ================'
+================ rep=1 mode=pb ================
++ date
+2026年 11月 30日 星期一 19:36:00 CST
++ run_many.py -mode pb -limit 10000 -tl 3600 benchmarks/qsort_only.txt
+['./run.sh', 'qsort_mt']
+['./run.sh', 'qsort_mt']
+['./run.sh', 'qsort_mt']
+['./run.sh', 'qsort_mt']
+ Hit schedule limit. PB done.
+['/home/operating/sctbench/scripts/run_single.sh', 'inspect_benchmarks', 'qsort_mt', '/home/operating/sctbench/benchmarks/__results/2026-11-30-19-36-00', '3600', '2', '3', '81', '0', '5', '10000', '0', '0', 'pb']
++ echo pb_rep1_rc=0
+pb_rep1_rc=0
++ date
+2026年 11月 30日 星期一 20:13:30 CST
++ for m in pb db dfs
++ echo '================ rep=1 mode=db ================'
+================ rep=1 mode=db ================
++ date
+2026年 11月 30日 星期一 20:13:30 CST
++ run_many.py -mode db -limit 10000 -tl 3600 benchmarks/qsort_only.txt
+['./run.sh', 'qsort_mt']
+['./run.sh', 'qsort_mt']
+['./run.sh', 'qsort_mt']
+['./run.sh', 'qsort_mt']
+['./run.sh', 'qsort_mt']
+ Hit schedule limit. DB done.
+['/home/operating/sctbench/scripts/run_single.sh', 'inspect_benchmarks', 'qsort_mt', '/home/operating/sctbench/benchmarks/__results/2026-11-30-20-13-30', '3600', '2', '3', '81', '0', '5', '10000', '0', '0', 'db']
++ echo db_rep1_rc=0
+db_rep1_rc=0
++ date
+2026年 11月 30日 星期一 20:55:40 CST
++ for m in pb db dfs
++ echo '================ rep=1 mode=dfs ================'
+================ rep=1 mode=dfs ================
++ date
+2026年 11月 30日 星期一 20:55:40 CST
++ run_many.py -mode dfs -limit 10000 -tl 3600 benchmarks/qsort_only.txt
+['./run.sh', 'qsort_mt']
+['/home/operating/sctbench/scripts/run_single.sh', 'inspect_benchmarks', 'qsort_mt', '/home/operating/sctbench/benchmarks/__results/2026-11-30-20-55-40', '3600', '2', '3', '81', '0', '0', '10000', '0', '0', 'dfs']
++ echo dfs_rep1_rc=0
+dfs_rep1_rc=0
++ date
+2026年 11月 30日 星期一 21:26:02 CST
++ for rep in 1 2 3
++ for m in pb db dfs
++ echo '================ rep=2 mode=pb ================'
+================ rep=2 mode=pb ================
++ date
+2026年 11月 30日 星期一 21:26:02 CST
++ run_many.py -mode pb -limit 10000 -tl 3600 benchmarks/qsort_only.txt
+['./run.sh', 'qsort_mt']
+['./run.sh', 'qsort_mt']
+['./run.sh', 'qsort_mt']
+['./run.sh', 'qsort_mt']
+['./run.sh', 'qsort_mt']
+ Hit schedule limit. PB done.
+['/home/operating/sctbench/scripts/run_single.sh', 'inspect_benchmarks', 'qsort_mt', '/home/operating/sctbench/benchmarks/__results/2026-11-30-21-26-02', '3600', '2', '3', '81', '0', '5', '10000', '0', '0', 'pb']
++ echo pb_rep2_rc=0
+pb_rep2_rc=0
++ date
+2026年 11月 30日 星期一 22:30:12 CST
++ for m in pb db dfs
++ echo '================ rep=2 mode=db ================'
+================ rep=2 mode=db ================
++ date
+2026年 11月 30日 星期一 22:30:12 CST
++ run_many.py -mode db -limit 10000 -tl 3600 benchmarks/qsort_only.txt
+['./run.sh', 'qsort_mt']
+['./run.sh', 'qsort_mt']
+['./run.sh', 'qsort_mt']
+['./run.sh', 'qsort_mt']
+['./run.sh', 'qsort_mt']
+ Hit schedule limit. DB done.
+['/home/operating/sctbench/scripts/run_single.sh', 'inspect_benchmarks', 'qsort_mt', '/home/operating/sctbench/benchmarks/__results/2026-11-30-22-30-12', '3600', '2', '3', '81', '0', '5', '10000', '0', '0', 'db']
++ echo db_rep2_rc=0
+db_rep2_rc=0
++ date
+2026年 11月 30日 星期一 23:12:25 CST
++ for m in pb db dfs
++ echo '================ rep=2 mode=dfs ================'
+================ rep=2 mode=dfs ================
++ date
+2026年 11月 30日 星期一 23:12:25 CST
++ run_many.py -mode dfs -limit 10000 -tl 3600 benchmarks/qsort_only.txt
+['./run.sh', 'qsort_mt']
+['/home/operating/sctbench/scripts/run_single.sh', 'inspect_benchmarks', 'qsort_mt', '/home/operating/sctbench/benchmarks/__results/2026-11-30-23-12-25', '3600', '2', '3', '81', '0', '0', '10000', '0', '0', 'dfs']
++ echo dfs_rep2_rc=0
+dfs_rep2_rc=0
++ date
+2026年 11月 30日 星期一 23:42:48 CST
++ for rep in 1 2 3
++ for m in pb db dfs
++ echo '================ rep=3 mode=pb ================'
+================ rep=3 mode=pb ================
++ date
+2026年 11月 30日 星期一 23:42:48 CST
++ run_many.py -mode pb -limit 10000 -tl 3600 benchmarks/qsort_only.txt
+['./run.sh', 'qsort_mt']
+['./run.sh', 'qsort_mt']
+['./run.sh', 'qsort_mt']
+['./run.sh', 'qsort_mt']
+['./run.sh', 'qsort_mt']
+ Hit schedule limit. PB done.
+['/home/operating/sctbench/scripts/run_single.sh', 'inspect_benchmarks', 'qsort_mt', '/home/operating/sctbench/benchmarks/__results/2026-11-30-23-42-48', '3600', '2', '3', '81', '0', '5', '10000', '0', '0', 'pb']
++ echo pb_rep3_rc=0
+pb_rep3_rc=0
++ date
+2026年 12月 01日 星期二 00:47:19 CST
++ for m in pb db dfs
++ echo '================ rep=3 mode=db ================'
+================ rep=3 mode=db ================
++ date
+2026年 12月 01日 星期二 00:47:19 CST
++ run_many.py -mode db -limit 10000 -tl 3600 benchmarks/qsort_only.txt
+['./run.sh', 'qsort_mt']
+['./run.sh', 'qsort_mt']
+['./run.sh', 'qsort_mt']
+['./run.sh', 'qsort_mt']
+['./run.sh', 'qsort_mt']
+ Hit schedule limit. DB done.
+['/home/operating/sctbench/scripts/run_single.sh', 'inspect_benchmarks', 'qsort_mt', '/home/operating/sctbench/benchmarks/__results/2026-12-01-00-47-19', '3600', '2', '3', '81', '0', '5', '10000', '0', '0', 'db']
++ echo db_rep3_rc=0
+db_rep3_rc=0
++ date
+2026年 12月 01日 星期二 01:29:10 CST
++ for m in pb db dfs
++ echo '================ rep=3 mode=dfs ================'
+================ rep=3 mode=dfs ================
++ date
+2026年 12月 01日 星期二 01:29:10 CST
++ run_many.py -mode dfs -limit 10000 -tl 3600 benchmarks/qsort_only.txt
+['./run.sh', 'qsort_mt']
+['/home/operating/sctbench/scripts/run_single.sh', 'inspect_benchmarks', 'qsort_mt', '/home/operating/sctbench/benchmarks/__results/2026-12-01-01-29-10', '3600', '2', '3', '81', '0', '0', '10000', '0', '0', 'dfs']
++ echo dfs_rep3_rc=0
+dfs_rep3_rc=0
++ date
+2026年 12月 01日 星期二 01:59:16 CST
++ echo BASELINES2_DONE
+BASELINES2_DONE

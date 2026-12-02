@@ -247,6 +247,18 @@ The process and results of reproducing this experiment are in
 
 ***
 
+### Comparison of other methods
+We also compared some experimental methods except for the period. Here, 
+we reproduced the qsort experiment and the deadlock01 experiment of sctbench 
+on three methods: IPB, IDB, and DFS, and compared the data.
+
+Please refer to the specific steps: https://github.com/mc-imperial/sctbench
+
+The virtual machine version, kernel version, and other environment used in the experiment, 
+as well as data comparison, are all mentioned in the following files during the experimental process:
+[`sctbench_baselines.md`](sctbench_baselines.md)
+
+
 ## 6. claim 3 (runtime overhead, RQ3)
 
 Reproduction of the second claim of the paper: **PERIOD is 2–30× slower than
