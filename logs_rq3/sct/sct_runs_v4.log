@@ -1,0 +1,80 @@
+[2026-11-30 10:07:59] V4: twostage (8 vCPU), native x3 + period x3, no timeout
+native run1: exit=0 time=.005065595 s
+native run2: exit=0 time=.005285423 s
+native run3: exit=0 time=.004869287 s
+period run1: exit=0 wall=2.255849412 s, schedules=33, errors=2
+period run2: exit=0 wall=1.508967687 s, schedules=33, errors=2
+period run3: exit=0 wall=2.109631392 s, schedules=33, errors=3
+---
+[2026-11-30 10:08:05] V4: reorder_5 (8 vCPU), native x3 + period x3, no timeout
+native run1: exit=0 time=.005393322 s
+native run2: exit=0 time=.005382409 s
+native run3: exit=0 time=.006689862 s
+period run1: exit=0 wall=14.027736098 s, schedules=225, errors=20
+period run2: exit=0 wall=10.438084155 s, schedules=225, errors=19
+period run3: exit=0 wall=12.413120679 s, schedules=225, errors=16
+---
+[2026-11-30 10:08:42] V4: reorder_10 (8 vCPU), native x3 + period x3, no timeout
+native run1: exit=0 time=.006955221 s
+native run2: exit=0 time=.005069943 s
+native run3: exit=0 time=.005529619 s
+period run1: exit=0 wall=167.684984464 s, schedules=2350, errors=80
+period run2: exit=0 wall=171.397379695 s, schedules=2350, errors=79
+period run3: exit=0 wall=211.321608583 s, schedules=2350, errors=86
+---
+[2026-11-30 10:17:53] V4: twostage_20 (8 vCPU), native x3 + period x3, no timeout
+native run1: exit=0 time=.008198166 s
+native run2: exit=0 time=.006661128 s
+native run3: exit=0 time=.007638893 s
+period run1: exit=0 wall=1397.249851774 s, schedules=10001, errors=460
+period run2: exit=0 wall=751.539000415 s, schedules=10001, errors=475
+[2026-11-30 13:01:13] V4 RESUME after pause (8-core CVE native inserted)
+[2026-11-30 13:01:13] V4: twostage_20 (8 vCPU), period run1..run3
+native run1: exit=0 time=.012606311 s
+native run2: exit=0 time=.005851991 s
+native run3: exit=0 time=.007592684 s
+period run1: exit=0 wall=2357.869255699 s, schedules=10001, errors=548
+period run2: exit=0 wall=3223.838942886 s, schedules=10001, errors=522
+period run3: exit=0 wall=2032.794592913 s, schedules=10001, errors=525
+---
+[2026-11-30 15:08:08] V4: reorder_20 (8 vCPU), period run1..run3
+native run1: exit=0 time=.008931742 s
+native run2: exit=0 time=.007885198 s
+native run3: exit=0 time=.008676668 s
+period run1: exit=0 wall=2477.969193539 s, schedules=10001, errors=2769
+period run2: exit=0 wall=1420.348126325 s, schedules=10001, errors=2773
+period run3: exit=0 wall=1311.152674575 s, schedules=10001, errors=2800
+---
+[2026-11-30 16:34:57] V4: twostage_50 (8 vCPU), period run1..run3
+native run1: exit=0 time=.013412817 s
+native run2: exit=0 time=.014024569 s
+native run3: exit=0 time=.016499832 s
+period run1: exit=0 wall=1617.233023391 s, schedules=10001, errors=517
+period run2: exit=0 wall=1350.180341597 s, schedules=10001, errors=527
+period run3: exit=0 wall=1318.512190683 s, schedules=10001, errors=512
+---
+[2026-11-30 17:46:24] V4: reorder_50 (8 vCPU), period run1..run3
+native run1: exit=0 time=.014285642 s
+native run2: exit=0 time=.010194055 s
+native run3: exit=0 time=.010021678 s
+period run1: exit=0 wall=2547.507233121 s, schedules=10001, errors=586
+period run2: exit=0 wall=1588.351454597 s, schedules=10001, errors=564
+period run3: exit=0 wall=1692.013570387 s, schedules=10001, errors=579
+---
+[2026-11-30 19:23:33] V4: twostage_100 (8 vCPU), period run1..run3
+native run1: exit=0 time=.022512443 s
+native run2: exit=0 time=.021747906 s
+native run3: exit=0 time=.019062012 s
+period run1: exit=0 wall=2376.886107980 s, schedules=10001, errors=14
+period run2: exit=0 wall=2338.820764426 s, schedules=10001, errors=12
+period run3: exit=0 wall=3280.125810067 s, schedules=10001, errors=23
+---
+[2026-11-30 21:36:50] V4: reorder_100 (8 vCPU), period run1..run3
+native run1: exit=0 time=.033458818 s
+native run2: exit=0 time=.021680140 s
+native run3: exit=0 time=.018889413 s
+period run1: exit=0 wall=2165.485739657 s, schedules=10001, errors=28
+period run2: exit=0 wall=2571.399177676 s, schedules=10001, errors=98
+period run3: exit=0 wall=2350.363365773 s, schedules=10001, errors=4
+---
+[2026-11-30 23:34:58] V4 ALL DONE

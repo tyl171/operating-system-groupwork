@@ -1,0 +1,216 @@
+[2026-11-30 09:37:03] 8-CORE native x3 for 10 CVEs (nproc=8)
+[2026-11-30 09:37:04] CVE-2009-3547 native x3 valid (8 vCPU)
+  att1 valid1: exit=0 time=.427854045 s
+  att2: INVALID segfault (rc=139), skipped
+  att3 valid2: exit=0 time=.664914439 s
+  att4 valid3: exit=0 time=.240712773 s
+---
+[2026-11-30 09:37:10] CVE-2011-2183 native x3 valid (8 vCPU)
+  att1 valid1: exit=0 time=.460822814 s
+  att2 valid2: exit=0 time=.235900557 s
+  att3 valid3: exit=0 time=.361766754 s
+---
+[2026-11-30 09:37:13] CVE-2013-1792 native x3 valid (8 vCPU)
+  att1 valid1: exit=0 time=.307833125 s
+  att2 valid2: exit=0 time=.278390051 s
+  att3 valid3: exit=0 time=.846114116 s
+---
+[2026-11-30 09:37:17] CVE-2015-7550 native x3 valid (8 vCPU)
+  att1 valid1: exit=0 time=1.304925914 s
+  att2 valid2: exit=0 time=.753281084 s
+  att3 valid3: exit=0 time=.386817758 s
+---
+[2026-11-30 09:37:23] CVE-2016-1972 native x3 valid (8 vCPU)
+  att1 valid1: exit=0 time=.589794234 s
+  att2 valid2: exit=0 time=.261417514 s
+  att3 valid3: exit=0 time=.389807493 s
+---
+[2026-11-30 09:37:25] CVE-2016-1973 native x3 valid (8 vCPU)
+  att1 valid1: exit=0 time=.436849968 s
+  att2 valid2: exit=0 time=.300309773 s
+  att3 valid3: exit=0 time=.223613077 s
+---
+[2026-11-30 09:37:28] CVE-2016-7911 native x3 valid (8 vCPU)
+  att1 valid1: exit=0 time=.351015606 s
+  att2 valid2: exit=0 time=.228496315 s
+  att3 valid3: exit=0 time=.280830758 s
+---
+[2026-11-30 09:37:31] CVE-2016-9806 native x3 valid (8 vCPU)
+  att1 valid1: exit=0 time=.305852799 s
+  att2 valid2: exit=0 time=.289827658 s
+  att3 valid3: exit=0 time=.433215904 s
+---
+[2026-11-30 09:37:34] CVE-2017-15265 native x3 valid (8 vCPU)
+  att1 valid1: exit=0 time=.481461267 s
+  att2 valid2: exit=0 time=.541845463 s
+  att3 valid3: exit=0 time=.236475295 s
+---
+[2026-11-30 09:37:37] CVE-2017-6346 native x3 valid (8 vCPU)
+  att1: INVALID segfault (rc=139), skipped
+  att2 valid1: exit=0 time=.407908631 s
+  att3 valid2: exit=0 time=.310692737 s
+  att4 valid3: exit=0 time=.339884729 s
+---
+[2026-11-30 09:37:43] 8-CORE NATIVE DONE
+[2026-11-30 09:54:41] 8-CORE native x3 for 10 CVEs (nproc=8)
+[2026-11-30 09:54:41] CVE-2009-3547 native x3 valid (8 vCPU)
+  att1 valid1: exit=0 time=.418553430 s
+  att2: INVALID segfault (rc=139), skipped
+  att3 valid2: exit=0 time=.172675885 s
+  att4 valid3: exit=0 time=.228652591 s
+---
+[2026-11-30 09:54:46] CVE-2011-2183 native x3 valid (8 vCPU)
+  att1 valid1: exit=0 time=.649082276 s
+  att2 valid2: exit=0 time=.493089234 s
+  att3 valid3: exit=0 time=.472709865 s
+---
+[2026-11-30 09:54:50] CVE-2013-1792 native x3 valid (8 vCPU)
+  att1 valid1: exit=0 time=.084499314 s
+  att2 valid2: exit=0 time=.600252502 s
+  att3 valid3: exit=0 time=.265798151 s
+---
+[2026-11-30 09:54:52] CVE-2015-7550 native x3 valid (8 vCPU)
+  att1 valid1: exit=0 time=.556804669 s
+  att2 valid2: exit=0 time=.597353947 s
+  att3 valid3: exit=0 time=.661568856 s
+---
+[2026-11-30 09:54:56] CVE-2016-1972 native x3 valid (8 vCPU)
+  att1 valid1: exit=0 time=.424820110 s
+  att2 valid2: exit=0 time=.998689855 s
+  att3 valid3: exit=0 time=.391179146 s
+---
+[2026-11-30 09:55:00] CVE-2016-1973 native x3 valid (8 vCPU)
+  att1 valid1: exit=0 time=.411188839 s
+  att2 valid2: exit=0 time=.359018962 s
+  att3 valid3: exit=0 time=.624077789 s
+---
+[2026-11-30 09:55:03] CVE-2016-7911 native x3 valid (8 vCPU)
+  att1 valid1: exit=0 time=.372148332 s
+  att2 valid2: exit=0 time=.359372338 s
+  att3 valid3: exit=0 time=.331838391 s
+---
+[2026-11-30 09:55:05] CVE-2016-9806 native x3 valid (8 vCPU)
+  att1 valid1: exit=0 time=.327835929 s
+  att2 valid2: exit=0 time=.158390773 s
+  att3 valid3: exit=0 time=.647477521 s
+---
+[2026-11-30 09:55:08] CVE-2017-15265 native x3 valid (8 vCPU)
+  att1 valid1: exit=0 time=.291433994 s
+  att2 valid2: exit=0 time=.335274221 s
+  att3 valid3: exit=0 time=.384008681 s
+---
+[2026-11-30 09:55:11] CVE-2017-6346 native x3 valid (8 vCPU)
+  att1: INVALID segfault (rc=139), skipped
+  att2 valid1: exit=0 time=.408843939 s
+  att3 valid2: exit=0 time=.616468409 s
+  att4 valid3: exit=0 time=.238739408 s
+---
+[2026-11-30 09:55:17] 8-CORE NATIVE DONE
+[2026-11-30 09:57:36] 8-CORE native x3 for 10 CVEs (nproc=8)
+[2026-11-30 09:57:37] CVE-2009-3547 native x3 valid (8 vCPU)
+  att1 valid1: exit=0 time=.279739313 s
+  att2 valid2: exit=0 time=.570472299 s
+  att3 valid3: exit=0 time=.333812783 s
+---
+[2026-11-30 09:57:41] CVE-2011-2183 native x3 valid (8 vCPU)
+  att1 valid1: exit=0 time=.513494716 s
+  att2 valid2: exit=0 time=.442459778 s
+  att3 valid3: exit=0 time=.304816524 s
+---
+[2026-11-30 09:57:44] CVE-2013-1792 native x3 valid (8 vCPU)
+  att1 valid1: exit=0 time=.579915821 s
+  att2 valid2: exit=0 time=.118899064 s
+  att3 valid3: exit=0 time=.577087372 s
+---
+[2026-11-30 09:57:47] CVE-2015-7550 native x3 valid (8 vCPU)
+  att1 valid1: exit=0 time=.547499255 s
+  att2 valid2: exit=0 time=.425699987 s
+  att3 valid3: exit=0 time=.292107221 s
+---
+[2026-11-30 09:57:50] CVE-2016-1972 native x3 valid (8 vCPU)
+  att1 valid1: exit=0 time=.351903116 s
+  att2 valid2: exit=0 time=.536732247 s
+  att3 valid3: exit=0 time=.467119140 s
+---
+[2026-11-30 09:57:53] CVE-2016-1973 native x3 valid (8 vCPU)
+  att1 valid1: exit=0 time=.281234338 s
+  att2 valid2: exit=0 time=.626919200 s
+  att3 valid3: exit=0 time=.570089641 s
+---
+[2026-11-30 09:57:56] CVE-2016-7911 native x3 valid (8 vCPU)
+  att1 valid1: exit=0 time=.367316823 s
+  att2 valid2: exit=0 time=.280837651 s
+  att3 valid3: exit=0 time=.456640213 s
+---
+[2026-11-30 09:57:59] CVE-2016-9806 native x3 valid (8 vCPU)
+  att1 valid1: exit=0 time=.304956454 s
+  att2 valid2: exit=0 time=.767699301 s
+  att3 valid3: exit=0 time=.373448582 s
+---
+[2026-11-30 09:58:03] CVE-2017-15265 native x3 valid (8 vCPU)
+  att1 valid1: exit=0 time=.500435037 s
+  att2 valid2: exit=0 time=.563381668 s
+  att3 valid3: exit=0 time=.271480096 s
+---
+[2026-11-30 09:58:06] CVE-2017-6346 native x3 valid (8 vCPU)
+  att1 valid1: exit=0 time=.304245527 s
+  att2 valid2: exit=0 time=.344203763 s
+  att3 valid3: exit=0 time=.373673164 s
+---
+[2026-11-30 09:58:08] 8-CORE NATIVE DONE
+[2026-11-30 10:07:38] 8-CORE native x3 for 10 CVEs (nproc=8)
+[2026-11-30 10:07:38] CVE-2009-3547 native x3 valid (8 vCPU)
+  att1 valid1: exit=0 time=.044748776 s
+  att2: INVALID segfault (rc=139), skipped
+  att3 valid2: exit=0 time=.013306543 s
+  att4: INVALID segfault (rc=139), skipped
+  att5 valid3: exit=0 time=.007108463 s
+---
+[2026-11-30 10:07:39] CVE-2011-2183 native x3 valid (8 vCPU)
+  att1 valid1: exit=0 time=.013639404 s
+  att2 valid2: exit=0 time=.012662475 s
+  att3 valid3: exit=0 time=.012291923 s
+---
+[2026-11-30 10:07:39] CVE-2013-1792 native x3 valid (8 vCPU)
+  att1 valid1: exit=0 time=.008237389 s
+  att2 valid2: exit=0 time=.007541656 s
+  att3 valid3: exit=0 time=.015580073 s
+---
+[2026-11-30 10:07:39] CVE-2015-7550 native x3 valid (8 vCPU)
+  att1 valid1: exit=0 time=.015878197 s
+  att2 valid2: exit=0 time=.015183382 s
+  att3: INVALID segfault (rc=139), skipped
+  att4 valid3: exit=0 time=.016083976 s
+---
+[2026-11-30 10:07:39] CVE-2016-1972 native x3 valid (8 vCPU)
+  att1 valid1: exit=0 time=.011208884 s
+  att2 valid2: exit=0 time=.010757931 s
+  att3 valid3: exit=0 time=.019056309 s
+---
+[2026-11-30 10:07:39] CVE-2016-1973 native x3 valid (8 vCPU)
+  att1 valid1: exit=0 time=.021133856 s
+  att2 valid2: exit=0 time=.011984318 s
+  att3 valid3: exit=0 time=.013032265 s
+---
+[2026-11-30 10:07:40] CVE-2016-7911 native x3 valid (8 vCPU)
+  att1: INVALID segfault (rc=139), skipped
+  att2 valid1: exit=0 time=.007399403 s
+  att3 valid2: exit=0 time=.016288969 s
+  att4 valid3: exit=0 time=.007317547 s
+---
+[2026-11-30 10:07:40] CVE-2016-9806 native x3 valid (8 vCPU)
+  att1 valid1: exit=0 time=.007577857 s
+  att2 valid2: exit=0 time=.013639647 s
+  att3 valid3: exit=0 time=.011964422 s
+---
+[2026-11-30 10:07:40] CVE-2017-15265 native x3 valid (8 vCPU)
+  att1 valid1: exit=0 time=.008846353 s
+  att2 valid2: exit=0 time=.007770112 s
+  att3 valid3: exit=0 time=.008590764 s
+---
+[2026-11-30 10:07:40] CVE-2017-6346 native x3 valid (8 vCPU)
+  att1 valid1: exit=0 time=.009448899 s
+  att2 valid2: exit=0 time=.008387492 s
+  att3 valid3: exit=0 time=.034339682 s
+---
+[2026-11-30 10:07:40] 8-CORE NATIVE DONE
