@@ -57,6 +57,26 @@ within a period.
 | Image digest | `sha256:8f47d8b9148f2db579627842026e722d0f205ddeab13e70ee41a8df3dbd59fbc` |
 | Side-channel mitigations | enabled (host default) |
 
+**SCTBench VM — Claim 2** (teammate's setup, used for the IPB/IDB/DFS
+comparison of section 5; the old kernel is a hard requirement of the
+Pin-based maple toolchain and cannot host PERIOD):
+
+| Component | Value |
+|-----------|-------|
+| Guest OS | Ubuntu 12.04.5 LTS (precise) |
+| Kernel | 3.13.0-32-generic (#57~precise1) |
+| Architecture | x86_64 |
+| gcc / g++ | 4.6.3 (Ubuntu/Linaro 4.6.3-1ubuntu5) |
+| make / python | GNU Make 3.81 / Python 2.7.3 |
+| SCTBench | upstream commit `d59ab26ddaedcd575ffb6a1f5e9711f7d6d2d9f2` (2021-12-16, "Add MIT license.") |
+| Pin | 2.12 (bundled with SCTBench) |
+| Maple | bundled with SCTBench (no separate version number) |
+
+**SCTBench VM — Claim 3** (second baseline machine, same distribution and
+toolchain, used for the full 19-program IPB/IDB/PCT reproduction of
+section 6; kernel 3.13.0-117-generic, 8 vCPU, SCTBench tree pinned to the
+VM's local disk — see section 6 "Build" for the environment fixes).
+
 All differences from the paper are listed in [`docs/deviations.md`](docs/deviations.md).
 
 ---
@@ -252,30 +272,41 @@ We also compared some experimental methods except for the period. Here,
 we reproduced the qsort experiment and the deadlock01 experiment of sctbench 
 on three methods: IPB, IDB, and DFS, and compared the data.
 
+This is a **pilot** on two programs; the full 19-program reproduction of the
+same baselines is in section 6.
+
 Please refer to the specific steps: https://github.com/mc-imperial/sctbench
 
 The virtual machine version, kernel version, and other environment used in the experiment, 
 as well as data comparison, are all mentioned in the following files during the experimental process:
-[`sctbench_baselines.md`](sctbench_baselines.md)
+[sctbench_baselines.md](sctbench_baselines.md)
 
 
-## 6. Claim 3 (runtime overhead, RQ3)
+## 6. Claim 3 (runtime overhead, RQ3) — Wang Ziqi, Lu Yuhang
 
 Reproduction of the second claim of the paper: **PERIOD is 2–30× slower than
-native execution** (Figure 7, §4.4). The IPB/IDB/PCT baselines were **not**
-reproduced: their SCTBench implementations are based on Pin, which requires a
-kernel ≤ 3.x, while PERIOD requires kernel ≥ 4.x — the two cannot run in one
-environment. The reasons and impact are covered in the deviations section of
-the final report.
+native execution, while IPB/IDB/PCT are 10–500× slower** (Figure 7, §4.4).
+Unlike the earlier `-d 3` pilot (kept locally, not committed), this final round
+uses the paper's settings: `-d 5` for the CVE benchmark and `-d 3 -f 10000`
+for SCTBench, three runs per program.
 
-The VM and environment are described in section 2.2; the instrumented PERIOD
-build (`build_all.sh`) is described in section 5 and is not repeated here.
+The IPB/IDB/PCT baselines **are** reproduced here with the SCTBench maple
+toolchain on a separate VM. They cannot share a machine with PERIOD: the maple
+tools are Pin-based and require an old kernel (≤ 3.x), while PERIOD requires
+kernel ≥ 4.x. We therefore run the baselines and *their* native denominators
+in one VM (Ubuntu 12.04 + 3.13 kernel), and PERIOD and *its* native
+denominators in another (Ubuntu 22.04 container, section 2.2). Each slowdown
+is a within-VM ratio, so the two environments do not mix. This two-VM design
+and the exclusion rules are recorded in [`docs/deviations.md`](docs/deviations.md).
 
 ### Build
 
-Each program additionally gets a **native build** from the same unmodified
-upstream source (no PERIOD instrumentation, no ASan), used as the denominator
-of the slowdown:
+**VM-A (PERIOD side, container `rq3vm`).** Two builds per program, from the
+same unmodified upstream source:
+
+1. **PERIOD build** — the upstream batch build (`./build_all.sh`, section 5).
+2. **Native build** — the plain, non-instrumented binary (no PERIOD
+   instrumentation, no ASan), used as the denominator of the slowdown:
 
 ```bash
 # inside the container, at the repository root
@@ -283,103 +314,206 @@ source tool/init_env.sh
 bash scripts/rq3/build_native.sh     # builds all 10 *_native binaries
 ```
 
-### Run
-
-The measurement scripts write all logs to `RQ3/<CVE-dir>/` (one folder per
-program, one file per run); they are uploaded under
-[`logs/claim2log/rq3/`](logs/claim2log/rq3/):
+**VM-B (baseline side, SCTBench maple).** The upstream SCTBench tree is
+pinned to the VM local disk (no shared folder) and built as-is; the CVE
+programs are wired into its runner by the `benchmarks/convul/` adapter
+(gcc `-std=gnu99` / g++ `-std=gnu++0x`, `-O0 -g -pthread`, output layout
+`obj/<name>/run/<name>.x`). Environment fixes: `libelf.a` rebuilt from source
+for the newer binutils; kernel upgraded to 3.13.0-117 to support 8 vCPU.
+Two g++-4.6 compatibility edits were required (semantics unchanged): removed
+the argument of `atomic_long instance_count(0)` in CVE-2016-1973.cpp and
+converted the designated initializer in CVE-2011-2183.cpp to positional.
 
 ```bash
-# native wall-clock timing (default 3 valid runs)
-bash scripts/rq3/time_native.sh CVE-2016-7911 2016-7911_native 3
-# PERIOD measurement (default 3 runs, single-run timeout 1800 s)
-bash scripts/rq3/run_period.sh CVE-2016-7911 2016-7911 3
+export ROOT=/home/vagrant/sctbench && source $ROOT/env_local.sh
+$ROOT/scripts/build_maple                             # Pin tools + maple .so
+cd $ROOT/benchmarks && python build_benchmarks        # SCT suites
+cd $ROOT/benchmarks/convul && python build.py         # 10 CVEs
 ```
 
-Both scripts are executed for each of the 10 CVEs; the binary names follow the
-`<number>_native` (native) / `<number>` (instrumented) pattern.
+### Run
 
-**Exclusion rules** (the paper does not define them; these are our rules, and
-every excluded run is kept in the logs):
+**VM-A.** The measurement scripts write one folder per program under
+`RQ3_d5/`, `RQ3_NATIVE_8CORE/`, `FIG7_SCT_V4/`; they are uploaded under
+[`logs_rq3/cve/`](logs_rq3/cve/), [`logs_rq3/native/`](logs_rq3/native/) and
+[`logs_rq3/sct/`](logs_rq3/sct/):
 
-- a native run that crashes (exit 139) because the race bug fires by itself is
-  invalid and re-run until 3 valid runs are collected;
+```bash
+# native wall-clock timing, 3 valid runs (re-runs on exit 139)
+bash scripts/rq3/time_native.sh CVE-2016-7911 2016-7911_native 3
+# PERIOD, paper settings: -d 5, 3 runs per program, single-run timeout 3600 s
+bash scripts/rq3/run_d5_all.sh
+```
 
-- a PERIOD run killed before its first schedule (`schedules = 0`) is invalid
-  and re-run;
+The nine SCT programs were run with the same structure at `-d 3 -f 10000`
+(three runs per program plus native; the driver script is not committed, its
+log is [`logs_rq3/sct/sct_runs_v4.log`](logs_rq3/sct/sct_runs_v4.log)).
 
-- per-run timeouts: 60 s (native) and 1800 s (PERIOD).
+**VM-B.** One driver runs the full matrix (19 programs × 3 methods × 3 rounds,
+seed 0/1/2; PB and DB sweep preemption/delay bounds 0–4 with a 360 s cap per
+bound, PCT runs 500 schedules with an 1800 s cap; budget = 30 min per method
+per round). Logs land in `benchmarks/__results_baseline/` as
+`<timestamp>--<suite>--<test>--<mode>--<bound>--.txt.gz` and are uploaded
+under [`logs_rq3/baselines/`](logs_rq3/baselines/):
+
+```bash
+cd ~ && nohup python drive19.py > drive19.out 2>&1 &
+# single (program, method, round) cell, for reference:
+python scripts/run_single.py convul CVE-2016-1972 benchmarks/__results_baseline 360 2 3 8 0 5 500 0 0 pb
+```
+
+Before the first PB/DB/PCT run of a program, its race database must exist:
+
+```bash
+python scripts/run_single.py convul CVE-2016-1972 benchmarks/__results 600 2 3 8 0 10 500 0 0 race
+```
+
+| Program | Native binary | Instrumented binary |
+|---|---|---|
+| CVE-2009-3547 | `2009-3547_native` | `2009-3547` |
+| CVE-2011-2183 | `2011-2183_native` | `2011-2183` |
+| CVE-2013-1792 | `2013-1792_native` | `2013-1792` |
+| CVE-2015-7550 | `2015-7550_native` | `2015-7550` |
+| CVE-2016-1972 | `2016-1972_native` | `2016-1972` |
+| CVE-2016-1973 | `2016-1973_native` | `2016-1973` |
+| CVE-2016-7911 | `2016-7911_native` | `2016-7911` |
+| CVE-2016-9806 | `2016-9806_native` | `2016-9806` |
+| CVE-2017-15265 | `2017-15265_native` | `2017-15265` |
+| CVE-2017-6346 | `2017-6346_native` | `2017-6346` |
+
+**Exclusion rules** (the paper does not define them; ours are listed in
+[`docs/deviations.md`](docs/deviations.md) and every
+excluded run is kept in the logs):
+
+- a native run that crashes (exit 139) — the race bug firing by itself — is
+  excluded and re-run until at least 3 valid runs are collected
+  ([`logs_rq3/native/native_8core.log`](logs_rq3/native/native_8core.log)
+  records every attempt, valid or not);
+- a PERIOD run killed before its first schedule is excluded without a
+  re-run: CVE-2017-6346 run 1 died in the ASan dry run before exploring any
+  schedule, so this program is scored on 2 valid runs
+  (`status=excluded: 0 schedules` in
+  [`results/rq3/rq3_period_runs.csv`](results/rq3/rq3_period_runs.csv));
+  every other CVE program has 3 valid runs;
+- one PCT round of CVE-2016-1973 (VM-B) hung on a single schedule for over
+  30 minutes while the same schedule completes in 11 s in the other rounds
+  (a Pin fluke); the round is kept in the logs and the inflated PCT row of
+  CVE-2016-1973 (776 ± 147) reflects it;
+- per-run timeouts: 60 s (native), 360 s per bound (PB/DB), 1800 s (PCT and
+  PERIOD). A `TIMEOUT OCCURRED` run counts toward the aggregate — truncation
+  by budget is the paper's own semantics, not a fault.
 
 ### Expected output
 
-Raw per-run log samples (native):
+Raw per-run logs (native, VM-A):
 
 ```
-[2026-11-15 10:03:15] native timing: CVE-2015-7550 / 2015-7550_native, reps=3
-run1: exit=0 time=.007103880 s
-run2: exit=0 time=.006257638 s
-run3: exit=0 time=.010192315 s
+[2026-11-30 09:37:17] CVE-2015-7550 native x3 valid (8 vCPU)
+  att1 valid1: exit=0 time=1.304925914 s
+  att2 valid2: exit=0 time=.753281084 s
+  att3 valid3: exit=0 time=.386817758 s
 ```
 
+PERIOD per-run bookkeeping (one row per run, extracted from the raw logs in
+[`logs_rq3/cve/`](logs_rq3/cve/) and
+[`logs_rq3/sct/`](logs_rq3/sct/);
+[`results/rq3/rq3_period_runs.csv`](results/rq3/rq3_period_runs.csv)):
+
 ```
-[2026-11-15 10:07:04] PERIOD run: CVE-2015-7550 / 2015-7550, reps=3, depth=3
-run1: wall=1.334540796 s, schedules=14, bugs_found=6
-run2: wall=1.836613408 s, schedules=14, bugs_found=4
-run3: wall=2.129647394 s, schedules=14, bugs_found=4
+suite,program,run,status,schedules,period_round_total,tool_time_s,per_schedule_ms,slowdown_x,errors_found,timeout_interleavings,bug_depth
+cve-d5,CVE-2015-7550,1,valid,14,14,1.85391,132.4221,8.43,6,0,5
+cve-d5,CVE-2017-6346,1,excluded: 0 schedules,0,0,,,,,,5
+sct-d3,twostage_20,1,valid,10000,10001,2357.32809,235.7328,27.15,548,1,3
 ```
 
-The slowdown of one run is the PERIOD tool's own reported `Time` total divided
-by its own `Round` total, divided by the native mean. All tables are
-regenerated from the raw logs with:
+Baselines (VM-B), one gz per (program, method, bound, round) under
+[`logs_rq3/baselines/`](logs_rq3/baselines/), key lines
+`finished execution <N>` and `execution time: <T>`:
+
+```
+2026-12-01-19-47-11--convul--CVE-2016-1973--pct--5,0,0--.txt.gz
+2026-12-01-17-35-22--convul--CVE-2016-1972--pb--0--.txt.gz
+```
+
+The slowdown of one run is the per-schedule time (total tool time ÷ total
+executions of the run) divided by the native median of the same VM. All
+tables are regenerated from the raw logs by:
 
 ```bash
-python3 scripts/rq3/analyze_rq3.py
+python3 scripts/rq3/analyze_rq3_fig7.py
 ```
 
-which writes [`results/rq3/rq3_summary.csv`](results/rq3/rq3_summary.csv),
-[`results/rq3/rq3_runs.csv`](results/rq3/rq3_runs.csv), the paper comparison
-values [`results/rq3/paper_fig7_estimates.csv`](results/rq3/paper_fig7_estimates.csv)
-and the figure
-[`results/rq3/figures/rq3_slowdown.png`](results/rq3/figures/rq3_slowdown.png).
+which writes [`results/rq3/rq3_summary_cve.csv`](results/rq3/rq3_summary_cve.csv),
+[`results/rq3/rq3_summary_sct.csv`](results/rq3/rq3_summary_sct.csv),
+[`results/rq3/rq3_period_runs.csv`](results/rq3/rq3_period_runs.csv),
+[`results/rq3/rq3_baseline_files.csv`](results/rq3/rq3_baseline_files.csv),
+[`results/rq3/rq3_stats.txt`](results/rq3/rq3_stats.txt), the paper
+comparison values
+[`results/rq3/paper_fig7_estimates.csv`](results/rq3/paper_fig7_estimates.csv)
+(pixel-measured from a 300 dpi Fig. 7) and the figures
+[`results/rq3/rq3_slowdown_cve.png`](results/rq3/rq3_slowdown_cve.png) /
+[`results/rq3/rq3_slowdown_sct.png`](results/rq3/rq3_slowdown_sct.png).
 
 ### Results
 
-| Program        | Native ms | PERIOD ms/schedule | Slowdown (mean ± std) | Paper (Fig. 7, eyeballed) |
-| -------------- | --------- | ------------------ | --------------------- | ------------------------- |
-| CVE-2009-3547  | 8.1       | 100.5              | 12.3 ± 2.2            | ≈3                        |
-| CVE-2011-2183  | 14.0      | 72.8               | 5.2 ± 0.5             | ≈8                        |
-| CVE-2013-1792  | 7.2       | 53.3               | 7.4 ± 2.3             | ≈30                       |
-| CVE-2015-7550  | 7.9       | 104.6              | 13.3 ± 5.1            | ≈15                       |
-| CVE-2016-1972  | 9.3       | 36.3               | 3.9 ± 0.4             | ≈28                       |
-| CVE-2016-1973  | 10.9      | 55.8               | 5.1 ± 0.3             | ≈18                       |
-| CVE-2016-7911  | 7.5       | 89.1               | 11.8 ± 2.1            | ≈1.5                      |
-| CVE-2016-9806  | 12.0      | 63.0               | 5.2 ± 1.4             | ≈18                       |
-| CVE-2017-15265 | 7.2       | 28.6               | 4.0 ± 0.2             | ≈29                       |
-| CVE-2017-6346  | 13.9      | 78.6               | 5.7 ± 0.3             | ≈7                        |
+**CVE benchmark** (slowdown ×, mean ± std over 3 runs):
 
-Our slowdowns range from **3.9× to 13.3× (median 5.5×)**, and **all 10
-programs lie inside the claimed 2–30× range**, so the claim is **supported**
-for the PERIOD-vs-native part. Absolute values are lower than the paper's
-bar-chart estimates, which is expected on faster hardware. Note that the paper
-does not state the schedule depth used for the Fig. 7 overhead measurement; we
-use `-d 3` uniformly (consistent with section 4 Testing). The impact of this
-difference is discussed in the deviations section.
+| Program | Native ms | PERIOD | Paper | IPB | IDB | PCT |
+|---|---|---|---|---|---|---|
+| CVE-2009-3547 | 21.7 | 7.0 ± 0.2 | ≈3.4 | 366 ± 41 | 361 ± 119 | 259 ± 80 |
+| CVE-2011-2183 | 12.9 | 5.3 ± 0.2 | ≈8.6 | 593 ± 75 | 608 ± 49 | 598 ± 33 |
+| CVE-2013-1792 | 10.5 | 4.4 ± 0.5 | ≈30 | 800 ± 73 | 670 ± 117 | 796 ± 53 |
+| CVE-2015-7550 | 15.7 | 8.5 ± 0.1 | ≈14.7 | 678 ± 52 | 533 ± 129 | 585 ± 16 |
+| CVE-2016-1972 | 13.7 | 3.2 ± 0.2 | ≈27.6 | 221 ± 13 | 214 ± 8 | 233 ± 6 |
+| CVE-2016-1973 | 15.4 | 5.3 ± 0.4 | ≈18.1 | 351 ± 141 | 339 ± 127 | 776 ± 147 |
+| CVE-2016-7911 | 10.3 | 11.9 ± 0.2 | ≈1.5 | 422 ± 75 | 381 ± 60 | 375 ± 73 |
+| CVE-2016-9806 | 11.1 | 4.4 ± 0.3 | ≈18.1 | 941 ± 88 | 918 ± 79 | 919 ± 64 |
+| CVE-2017-15265 | 8.4 | 4.6 ± 0.3 | ≈29.3 | 1096 ± 82 | 1078 ± 58 | 1082 ± 23 |
+| CVE-2017-6346 | 17.4 | 7.4 ± 0.5 | ≈6.9 | 536 ± 69 | 595 ± 22 | 566 ± 20 |
+
+**SCTBench** (PERIOD `-d 3 -f 10000`; baseline data missing for
+reorder_50/100 — the VM-B driver was stopped before reaching them — and
+reorder_20 has a single valid round):
+
+| Program | Native ms | PERIOD | IPB | IDB | PCT |
+|---|---|---|---|---|---|
+| twostage (3 thr) | 5.1 | 10.1 ± 2.0 | 764 ± 111 | 905 ± 63 | 743 ± 36 |
+| twostage_20 (21) | 8.7 | 29.2 ± 7.1 | 513 ± 53 | 572 ± 85 | 542 ± 56 |
+| twostage_50 (51) | 14.7 | 9.8 ± 1.1 | 400 ± 29 | 418 ± 4 | 363 ± 32 |
+| twostage_100 (101) | 21.1 | 12.6 ± 2.5 | 344 ± 17 | 341 ± 14 | 337 ± 8 |
+| reorder_5 (6) | 5.8 | 9.3 ± 1.4 | 631 ± 79 | 628 ± 40 | 610 ± 14 |
+| reorder_10 (11) | 5.9 | 13.3 ± 1.8 | 748 ± 175 | 753 ± 80 | 783 ± 14 |
+| reorder_20 (21) | 8.5 | 20.4 ± 7.6 | 613 (1 rep) | 517 (1 rep) | — |
+| reorder_50 (51) | 11.5 | 16.9 ± 4.6 | — | — | — |
+| reorder_100 (101) | 24.7 | 9.6 ± 0.8 | — | — | — |
+
+**Verdicts.** PERIOD: 3.2–11.9× on the CVE benchmark and 9.3–29.2× on
+SCTBench — **all 19 programs inside the claimed 2–30× band** (10/10 and 9/9),
+so the PERIOD-vs-native part of the claim is **supported**. IPB/IDB/PCT:
+**214–1096×** across all programs, one to two orders of magnitude above
+PERIOD everywhere, so the *ordering* half of the claim (baselines ≫ PERIOD,
+paper 10–500×) is **supported**; the top of our baseline envelope is ~2×
+above the paper's 500× ceiling (CVE-2017-15265 ≈ 1096×), which we attribute
+to the Pin startup cost amortized over few schedules and the VM environment
+(see deviations). The three baselines agree within < 2× of each other on
+every program, as in the paper. Baseline slowdown falls as thread count
+rises (twostage_100 ≈ 340× vs twostage ≈ 800×), matching the paper's
+Fig. 7 pattern.
+
+Full discrepancy analysis:
+[`docs/deviations.md`](docs/deviations.md).
 
 ### Runtime
 
 - `build_native.sh`: a few seconds for all 10 programs.
+- `time_native.sh`: seconds per program; `run_d5_all.sh`: about 90 minutes
+  for all 10 CVEs (3 runs each).
+- `run_sct_v4_resume.sh`: a few hours for 9 SCT programs plus native.
+- VM-B baseline driver: roughly 30 min per (method, round) budget; the full
+  19-program matrix took about six days of mostly unattended wall-clock time.
+- `analyze_rq3_fig7.py`: seconds.
 
-- `time_native.sh`: seconds per program.
-
-- `run_period.sh`: 1 s to 30 s per run depending on the schedule count
-  (CVE-2011-2183 explores over 360 schedules), up to a few minutes for a
-  whole program.
-
-All raw logs are in [`logs/claim2log/rq3/`](logs/claim2log/rq3/); the
-discarded pilot trials are kept in
-[`logs/claim2log/rq3/pilot/`](logs/claim2log/rq3/pilot/).
-
-
+All raw logs: [`logs_rq3/`](logs_rq3/) (final round).
 
 
 
