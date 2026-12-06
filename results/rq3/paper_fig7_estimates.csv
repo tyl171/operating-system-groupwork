@@ -1,0 +1,11 @@
+cve,paper_period_slowdown_x,note
+CVE-2009-3547,3.4,measured from Figure 7 (blue PERIOD bar) by pixel analysis of a 300 dpi raster; about +/-1
+CVE-2011-2183,8.6,same
+CVE-2013-1792,30.2,same
+CVE-2015-7550,14.7,same
+CVE-2016-1972,27.6,same
+CVE-2016-1973,18.1,same
+CVE-2016-7911,1.5,bar too small to measure; read off as roughly 1-2
+CVE-2016-9806,18.1,same as first row
+CVE-2017-15265,29.3,same
+CVE-2017-6346,6.9,same

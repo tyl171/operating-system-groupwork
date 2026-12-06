@@ -1,0 +1,5 @@
+native_session_used_for_cve=2026-11-30 10:07:38
+cve_inside_2_30x=10/10
+spearman_ours_vs_paper_cve=-0.845 n=10
+spearman_t=-4.47 p_two_sided=0.0021 (t-approximation)
+sct_inside_2_30x=9/9
