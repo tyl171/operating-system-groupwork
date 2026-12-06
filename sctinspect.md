@@ -1,4 +1,4 @@
-Claim 3 — Period detects the bugs in a sample of SCTBench programs (Table 2)
+Claim 2 — Period detects the bugs in a sample of SCTBench programs (Table 2)
 
 Table 2 in the original paper: ![alt text](logs/claim2log/table2.png)
 
