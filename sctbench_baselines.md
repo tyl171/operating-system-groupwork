@@ -1,4 +1,4 @@
-Claim 3, baselines — Period against SCTBench's own algorithms
+Claim 2, baselines — Period against SCTBench's own algorithms
 
 `sctinspect.md` compares our PERIOD runs with the Period column of Table 2. That
 table also carries, for the same programs, what SCTBench's own controlled-
