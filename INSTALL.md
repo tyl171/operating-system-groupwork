@@ -21,7 +21,7 @@ sudo chrt -d --sched-runtime 1000000 --sched-period 5000000 --sched-deadline 500
 If `chrt` returns `Invalid argument`, the kernel lacks `SCHED_DEADLINE` and
 PERIOD cannot run — use a different kernel/OS.
 
-1. install Docker
+## 1. install Docker
 
 ```bash
 sudo apt update
