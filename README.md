@@ -98,7 +98,7 @@ Total Error Interleavings: 4
 Total Timeouts Interleavings: 0
 ```
 
-## 5.claim2
+## 5.Claim2
 
 
 
@@ -259,7 +259,7 @@ as well as data comparison, are all mentioned in the following files during the 
 [`sctbench_baselines.md`](sctbench_baselines.md)
 
 
-## 6. claim 3 (runtime overhead, RQ3)
+## 6. Claim 3 (runtime overhead, RQ3)
 
 Reproduction of the second claim of the paper: **PERIOD is 2–30× slower than
 native execution** (Figure 7, §4.4). The IPB/IDB/PCT baselines were **not**
